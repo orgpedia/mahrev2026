@@ -1,0 +1,40 @@
+mahrev2026: 439 GRs read (0 set aside, left out)
+
+each cell: how many, and their share of the column's GRs (or of what the measure says, [of ...])
+
+                                                         all     before 2010       2010-2019       from 2020
+GRs                                                      439               0               0             439
+pages                                                  2,358               0               0           2,358
+pages read by OCR                                          2               0               0               2
+
+scans (a page with no text layer)                    0 (0%)               -               -          0 (0%) 
+legacy font or hidden text, read by OCR            1 (0.2%)               -               -        1 (0.2%) 
+pages read by OCR [of pages]                       2 (0.1%)               -               -        2 (0.1%) 
+words a page (median)                                   213               -               -             213 
+under 30 words a page                              1 (0.2%)               -               -        1 (0.2%) 
+characters not converted                          10 (2.3%)               -               -       10 (2.3%) 
+no subject                                           0 (0%)               -               -          0 (0%) 
+no order number                                   42 (9.6%)               -               -       42 (9.6%) 
+no order kind                                     29 (6.6%)               -               -       29 (6.6%) 
+no issue date                                    74 (16.9%)               -               -      74 (16.9%) 
+no GR code                                        123 (28%)               -               -       123 (28%) 
+no issue date, nor the portal's                      0 (0%)               -               -          0 (0%) 
+no decision section                               32 (7.3%)               -               -       32 (7.3%) 
+no masthead section                               31 (7.1%)               -               -       31 (7.1%) 
+no signature section                              123 (28%)               -               -       123 (28%) 
+a section found without its heading               23 (5.2%)               -               -       23 (5.2%) 
+with tables                                     256 (58.3%)               -               -     256 (58.3%) 
+a table cell spilling                               13 (3%)               -               -         13 (3%) 
+a scan's table not kept                              0 (0%)               -               -          0 (0%) 
+flagged: a sentence cut in two                  185 (42.1%)               -               -     185 (42.1%) 
+flagged: a table to check                         114 (26%)               -               -       114 (26%) 
+flagged: list lines read as one paragraph          5 (1.1%)               -               -        5 (1.1%) 
+flagged: suspect characters                      76 (17.3%)               -               -      76 (17.3%) 
+issue date = portal's date (of those read)      354 (99.2%)               -               -     354 (99.2%) 
+GR code = portal's code (of those read)                   -               -               -               - 
+
+(no other department's scorecard: nothing compared)
+  issue date differs from the portal's: 3 GRs (3 within a month), review/setup/scorecard/dates.tsv
+
+20 GRs for a person to mark (ok: y/n; note: what is wrong): review/setup/samples.tsv
+for a person to read: review/setup/scorecard.html
