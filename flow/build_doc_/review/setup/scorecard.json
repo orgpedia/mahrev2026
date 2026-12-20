@@ -2,7 +2,7 @@
  "dept": "mahrev2026",
  "grs": 440,
  "set_aside": 0,
- "date": "2026-12-15",
+ "date": "2026-12-20",
  "run": {
   "listed": 440,
   "to_read": 440,
@@ -77,10 +77,10 @@
    "from 2020": 0.2
   },
   "no issue date": {
-   "all": 10.0,
+   "all": 5.9,
    "before 2010": null,
    "2010-2019": null,
-   "from 2020": 10.0
+   "from 2020": 5.9
   },
   "no GR code": {
    "all": 21.4,
@@ -95,10 +95,10 @@
    "from 2020": 0.0
   },
   "no decision section": {
-   "all": 0.2,
+   "all": 0.5,
    "before 2010": null,
    "2010-2019": null,
-   "from 2020": 0.2
+   "from 2020": 0.5
   },
   "no masthead section": {
    "all": 0.2,
@@ -107,16 +107,16 @@
    "from 2020": 0.2
   },
   "no signature section": {
-   "all": 20.9,
+   "all": 20.7,
    "before 2010": null,
    "2010-2019": null,
-   "from 2020": 20.9
+   "from 2020": 20.7
   },
   "a section found without its heading": {
-   "all": 5.2,
+   "all": 5.0,
    "before 2010": null,
    "2010-2019": null,
-   "from 2020": 5.2
+   "from 2020": 5.0
   },
   "with tables": {
    "all": 58.2,
@@ -161,10 +161,10 @@
    "from 2020": 10.2
   },
   "issue date = portal's date (of those read)": {
-   "all": 99.2,
+   "all": 99.3,
    "before 2010": null,
    "2010-2019": null,
-   "from 2020": 99.2
+   "from 2020": 99.3
   },
   "GR code = portal's code (of those read)": {
    "all": null,
@@ -284,13 +284,13 @@
   },
   "no issue date": {
    "all": [
-    44,
+    26,
     440
    ],
    "before 2010": null,
    "2010-2019": null,
    "from 2020": [
-    44,
+    26,
     440
    ]
   },
@@ -320,13 +320,13 @@
   },
   "no decision section": {
    "all": [
-    1,
+    2,
     440
    ],
    "before 2010": null,
    "2010-2019": null,
    "from 2020": [
-    1,
+    2,
     440
    ]
   },
@@ -344,25 +344,25 @@
   },
   "no signature section": {
    "all": [
-    92,
+    91,
     440
    ],
    "before 2010": null,
    "2010-2019": null,
    "from 2020": [
-    92,
+    91,
     440
    ]
   },
   "a section found without its heading": {
    "all": [
-    23,
+    22,
     440
    ],
    "before 2010": null,
    "2010-2019": null,
    "from 2020": [
-    23,
+    22,
     440
    ]
   },
@@ -452,14 +452,14 @@
   },
   "issue date = portal's date (of those read)": {
    "all": [
-    385,
-    388
+    405,
+    408
    ],
    "before 2010": null,
    "2010-2019": null,
    "from 2020": [
-    385,
-    388
+    405,
+    408
    ]
   },
   "GR code = portal's code (of those read)": {
@@ -493,16 +493,16 @@
   "core:section_inferred": {
    "step": "role_check",
    "severity": "info",
-   "issues": 23,
-   "share": 5.2,
-   "grs": 23
+   "issues": 22,
+   "share": 5.0,
+   "grs": 22
   },
   "core:running_header": {
    "step": "role_check",
    "severity": "warning",
-   "issues": 29,
-   "share": 1.8,
-   "grs": 8
+   "issues": 28,
+   "share": 1.6,
+   "grs": 7
   },
   "core:text_left": {
    "step": "text",
@@ -514,14 +514,14 @@
   "core:role_missing": {
    "step": "role_check",
    "severity": "warning",
-   "issues": 231,
+   "issues": 213,
    "share": 27.0,
    "grs": 119
   },
   "core:block_unfinished": {
    "step": "block_check",
    "severity": "info",
-   "issues": 489,
+   "issues": 458,
    "share": 38.0,
    "grs": 167
   },
@@ -567,6 +567,13 @@
    "share": 2.7,
    "grs": 12
   },
+  "core:personal_review": {
+   "step": "personal",
+   "severity": "warning",
+   "issues": 2,
+   "share": 0.5,
+   "grs": 2
+  },
   "core:date_order": {
    "step": "role_check",
    "severity": "warning",
@@ -581,12 +588,33 @@
    "share": 3.4,
    "grs": 15
   },
+  "core:split_disagrees": {
+   "step": "main_text",
+   "severity": "info",
+   "issues": 6,
+   "share": 1.4,
+   "grs": 6
+  },
   "core:lines_run_together": {
    "step": "block_check",
    "severity": "info",
    "issues": 4,
    "share": 0.9,
    "grs": 4
+  },
+  "core:text_garbled": {
+   "step": "text_grade",
+   "severity": "warning",
+   "issues": 1,
+   "share": 0.2,
+   "grs": 1
+  },
+  "core:page_unread": {
+   "step": "ink",
+   "severity": "warning",
+   "issues": 1,
+   "share": 0.2,
+   "grs": 1
   },
   "unipdf:unconverted_char": {
    "step": "text",
