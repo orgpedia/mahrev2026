@@ -1,1 +1,48 @@
-[]
+[
+ {
+  "id": "indic-20261222T164227-0",
+  "model": "indic",
+  "service": "indic",
+  "handle": "batch_0bdd276401894b299368ef61",
+  "keys": [
+   "d00726a02df7dccbe55ec3544d096c2b1fd351a44cdc30018acaff8b16ace7a7",
+   "75e7588ea6b83207afb16cbfd194aa9c24ee39bcd64021a4080f32ee2094719d",
+   "fadf47bb9dab8ecdabe3df95c18e83bb6def28b2a56b2fbd4d1d1a90787000ea",
+   "76345b9417389dcc601309b9988d0f0d9c4f98cbc5654d5a2e07f8792ab04085",
+   "688502fc9cbaabc40b2f18ffd7e27ee1427024416123913e9b99e0b60a353f27",
+   "1d1a3bbc3c7c372e6419fef4a3665e710654d3ce8c510c60c89566942d81f79b",
+   "0c1276ea256edeecfa408b45a555c62b2fc220c42b850050137accfe5ddbcf1d",
+   "34bde9ee6b907122ae2f16a911f8a15003354c5ecce5ae745c2f70a804e53853",
+   "e77455f129f4f18fc5d1ba8cb4b31f8caf8817f5ba47c546dd08f8c1b0b1f924"
+  ],
+  "files": [
+   "f_2527a2a2bab48b4e",
+   "f_735ff538367c3595",
+   "f_c2535cef6194a5d0"
+  ],
+  "sent_at": "2026-12-22T16:42:27.792155+00:00",
+  "state": "done",
+  "cost": 0.0536,
+  "closed_at": "2026-12-22T16:45:30.487873+00:00",
+  "answers": 9
+ },
+ {
+  "id": "indic-20261222T164601-1",
+  "model": "indic",
+  "service": "indic",
+  "handle": "batch_d037b8478fe44ab1a34eb6f6",
+  "keys": [
+   "3768bf4fdb9f734e577af876cda23f9eb2595912342e5eed192bff6ab0a5deca",
+   "8cab1610fb2ba3717ab8f9bd4842f9490de0d7a1099abde06d9a65c6c79c7a02"
+  ],
+  "files": [
+   "f_2527a2a2bab48b4e",
+   "f_c2535cef6194a5d0"
+  ],
+  "sent_at": "2026-12-22T16:46:01.308215+00:00",
+  "state": "done",
+  "cost": 0.050800000000000005,
+  "closed_at": "2026-12-22T16:49:03.920192+00:00",
+  "answers": 2
+ }
+]
